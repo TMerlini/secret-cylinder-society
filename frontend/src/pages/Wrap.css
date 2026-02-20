@@ -1,0 +1,554 @@
+/* Main wrap page */
+.wrap-page {
+  max-width: 1400px;
+  width: 100%;
+  background: linear-gradient(180deg, #f6fff9 0%, #eafaf0 100%);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 18px;
+  margin: 0 auto;
+}
+
+.wrap-page h1 {
+  grid-column: 1 / -1;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.connect-prompt {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #fff 0%, #f2faf6 100%);
+  border-radius: 12px;
+  border: 2px solid rgba(5, 50, 40, 0.06);
+}
+
+.connect-prompt p {
+  margin-bottom: 1.5rem;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Left preview panel */
+.preview-panel {
+  background: linear-gradient(180deg, #fff 0%, #f2faf6 100%);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 2px solid rgba(5, 50, 40, 0.06);
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.preview-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(5, 50, 40, 0.06);
+}
+
+.preview-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.sprite-frame {
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 12px;
+}
+
+.sprite-frame.preview-split {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: auto;
+  min-height: 180px;
+}
+
+.nft-preview-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.preview-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.nft-preview {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.nft-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+.nft-preview.empty-preview {
+  background: linear-gradient(180deg, #f8f8f8 0%, #f0f0f0 100%);
+  color: var(--muted);
+  font-size: 48px;
+}
+
+.nft-preview.wrapped-preview {
+  position: relative;
+}
+
+/* Keep ::after disabled since we're using inline div now */
+.nft-preview.wrapped-preview::after {
+  display: none;
+}
+
+.nft-preview.clickable-preview {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.nft-preview.clickable-preview:hover {
+  transform: scale(1.02);
+}
+
+.preview-arrow {
+  font-size: 24px;
+  color: var(--muted);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+}
+
+.meta .name {
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 10px;
+  background: #f0f8f0;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  text-transform: uppercase;
+}
+
+/* Right area */
+.right-area {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Collection input */
+.collection-input {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.collection-input label {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: block;
+  text-transform: uppercase;
+}
+
+.collection-address {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f8f8f8;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  color: var(--text);
+  font-family: monospace;
+  font-size: 11px;
+}
+
+/* Sections container for horizontal layout */
+.sections-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 12px;
+  min-width: 0;
+}
+
+.section-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.box-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: linear-gradient(180deg, #fff 0%, #f2faf6 100%);
+  border-radius: 8px 8px 0 0;
+  border: 2px solid rgba(5, 50, 40, 0.06);
+  border-bottom: none;
+}
+
+.box-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.arrow-btn {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.arrow-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text);
+}
+
+.box-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}
+
+.wallpaper {
+  background: linear-gradient(180deg, #fff 0%, #f2faf6 100%);
+  border: 2px solid rgba(5, 50, 40, 0.06);
+  border-radius: 0 0 8px 8px;
+  padding: 12px;
+  min-height: 300px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.nft-grid-empty {
+  text-align: center;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, #2b9f6b, #23885d);
+  color: white;
+  box-shadow: 0 4px 10px rgba(43, 159, 107, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(43, 159, 107, 0.4);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Preview Modal */
+.preview-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.preview-modal-content {
+  background: linear-gradient(180deg, #fff 0%, #f2faf6 100%);
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.preview-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  transition: all 0.2s;
+}
+
+.preview-modal-close:hover {
+  background: rgba(0, 0, 0, 0.2);
+  transform: scale(1.1);
+}
+
+.preview-modal-header {
+  margin-bottom: 16px;
+  padding-right: 40px;
+}
+
+.preview-modal-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.preview-modal-collection {
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.preview-modal-image-container {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Overlay now handled via inline styles in JSX for chain-specific caps */
+.preview-modal-image-container.wrapped-preview::after {
+  display: none;
+}
+
+.preview-modal-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+.wrapper-info {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Chain Selector Styles */
+.chain-selector-container {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(5, 50, 40, 0.06);
+}
+
+.chain-selector-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chain-selector-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chain-selector-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  background: transparent;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--text);
+}
+
+.chain-selector-btn:hover {
+  background: rgba(0, 0, 0, 0.03);
+  transform: translateY(-1px);
+}
+
+.chain-selector-btn.selected {
+  border-width: 2px;
+  font-weight: 600;
+}
+
+.chain-color-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+/* Chain Selector Carousel */
+.chain-selector-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.chain-nav-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+}
+
+.chain-nav-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text);
+}
+
+.chain-nav-btn:active {
+  transform: scale(0.95);
+}
+
+.chain-selector-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-grow: 1;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.chain-name-display {
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .wrap-page {
+    grid-template-columns: 1fr;
+  }
+  
+  .sections-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrap-page {
+    width: 100%;
+    padding: 12px;
+  }
+  
+  .preview-panel {
+    max-height: none;
+  }
+  
+  .sprite-frame.preview-split {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

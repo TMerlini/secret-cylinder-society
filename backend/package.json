@@ -1,0 +1,21 @@
+{
+  "name": "zylla-backend",
+  "version": "1.0.0",
+  "description": "Backend API for NFT wrapping and bridging metadata/image processing",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.15.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.32.6",
+    "web3": "^4.2.0"
+  }
+}

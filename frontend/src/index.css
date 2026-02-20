@@ -1,0 +1,43 @@
+:root {
+  --bg: #0b3b2e;
+  --panel: #e9f5f0;
+  --muted: #6b7b76;
+  --accent: #2b9f6b;
+  --text: #072b1f;
+  --border: rgba(5, 50, 40, 0.06);
+  --grass-bg: linear-gradient(180deg, #def6dc 0%, #b7e9d2 100%);
+  --slot-size: 72px;
+  --gap: 8px;
+  font-family: 'Courier New', monospace, ui-monospace, system-ui;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #d7f0e6 0%, #b7e9d2 100%);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+input, select {
+  font-family: inherit;
+}
+

@@ -1,0 +1,58 @@
+.wallet-connect {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #2b9f6b, #23885d);
+  color: white;
+  border: none;
+  font-weight: 700;
+  transition: all 0.2s;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 5px rgba(43, 159, 107, 0.3);
+}
+
+.wallet-connect:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(43, 159, 107, 0.4);
+}
+
+.wallet-connect:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.wallet-connected {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.wallet-address {
+  padding: 0.5rem 0.75rem;
+  background: linear-gradient(180deg, #fff, #f4f4f4);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.wallet-disconnect {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #fff, #f4f4f4);
+  color: var(--text);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  font-weight: 700;
+  transition: all 0.2s;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.wallet-disconnect:hover {
+  background: linear-gradient(180deg, #f0f8f0, #e0f0e0);
+  transform: translateY(-1px);
+}
+
